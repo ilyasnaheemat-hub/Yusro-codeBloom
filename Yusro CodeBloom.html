@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>final project</title>
+    <link rel="stylesheet" href="Yusro CodeBloom.css">
+    <link rel="stylesheet" href=" https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-------------header----------------->
+    <header class="header">
+        <a href="#"><img src="image/finalprojectlogo.png" alt="logo"></a>
+        <div class="navMenu" id="navMenu">
+        <i class="fa-solid fa-circle-xmark"onclick="closeMenu()"></i>
+        <ul>
+            <li><a href="Yusro codeBloom.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li> 
+           
+        </ul>
+        </div>
+        <i class="fa-solid fa-bars"onclick="openMenu()"></i>
+            </header>
+    <!-------------home session------------->
+    <section class="Home" id="Home">
+       <div class="home-content">
+           <div class="show">
+            <span class="first">Hello</span>   
+            <span class="second">I'm</span>
+           </div>
+           <h1>Naheemat Ilyas</h1>
+           <h3>Design <span>Technologist</span></h3>
+           <p>We use our unique combination of design technology skill to create product that solve real-world problems.</p>
+           <div class="button">
+           <a href="#" class="btn">About me</a>  
+           </div> 
+       </div>
+    </section>  
+    <!------------about session-------------->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="image/HIJAB.JPG" alt="photo">
+        </div>
+        <div class="about-text">
+            <h2>About <span>Me</span></h2>
+            <h4>Design Technologist</h4>
+            <p>I'm a muslimah, a learner, a tech enthusiant and a designer who is passonionate about learning and also creating beautiful and intuitive user experience, I have an understanding of design principles and best practices, and I'm also a beliver in the power of collaboration, and I love seeing other talented designers and developers creating amazing product. I'm excited to see what the future hold for the world of digital design.</p>
+       </div>
+         <a href="#" class="btn">More About</a>
+     </section>
+      
+    <!------------services session------------->
+    <section class="services" id="services">
+        <div class="text-title">
+        <h2><span>My</span> Services</h2>    
+        </div>
+        <div class="services-content">
+         <div class="box">
+         <h3>Frontend Developer</h3>
+         <p>I specialized in creating clean designs, attractive layouts and smooth user experiences using HTML, CSS and JAVASCRIPT. </p>
+         <a href="#" class="btn">Read More</a>
+         </div>
+        <div class="box">
+            <h3>Graphic Designer</h3>
+            <p>I am looking forward in learning this design. </p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+        
+         <div class="box">
+            <h3>Fashion Designer</h3>
+            <p>I have experience about fashion designing, I can make different wears of your likes and make it up to your taste. </p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+        </section>
+        <!-----------portfolio session----------->
+        <section class="portfolio" id="portfolio">
+        <div class="project-content">
+          <h2>My <span>Project</span></h2>  
+        </div>
+          <div class="project-container">
+              <div class="project">
+                <h3>HTML/CSS Exercise</h3>
+                 <a href="https://codebloomaccessibility.netlify.app/" target="_blank">view project</a>
+              </div>
+              <div class="project">  
+                <h3>Student Login</h3>
+                 <a href="https://firstbloomalo.netlify.app/" target="_blank">view project</a>
+              </div>
+         </div>
+        </section>
+     <!--------------contact session-------------->
+     <section class="contact" id="contact">
+         <div class="contact-text">
+           <h2>Contact <span>Me</span></h2>  
+           <h4>Whatever your project may be...</h4>
+           <p>As a design technologist, I am skilled in transforming ideas into beautiful, responsive and users-friendly website.</p> 
+         <div class="list">
+           <li><a href="#">+2348060261384</a></li>  
+           <li><a href="#">ilyasnaheemat@gmail.com</a></li>
+         </div>
+         </div>
+     </section>
+     <!---------footer---------->
+     <footer class="footer">
+         <div class="attribution">
+            <p>Design By Yusro CodeBloom</p> 
+         </div>
+         <div class="move-up">
+             <a href="#Home"><i class="fa-solid fa-arrow-up"></i></a>
+         </div>
+     </footer>
+     
+      <!----------js for toggle menu--------->
+      <script>
+       var navMenu=document.getElementById("navMenu");
+         function openMenu(){
+             navMenu.style.right="0"
+         }
+         function closeMenu(){
+             navMenu.style.right="-200px"
+         }
+      </script>
+</body>
+</html>

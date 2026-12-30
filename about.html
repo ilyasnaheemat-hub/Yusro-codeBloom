@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>final project</title>
+    <link rel="stylesheet" href="Yusro CodeBloom.css">
+    <link rel="stylesheet"href=" https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    
+    <!-------------header----------------->
+    <header class="header">
+        <a href="#"><img src="image/finalprojectlogo.png" alt="logo"></a>
+        <div class="navMenu" id="navMenu">
+        <i class="fa-solid fa-circle-xmark"onclick="closeMenu()"></i>
+        <ul>
+            <li><a href="Yusro codeBloom.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li> 
+       </ul>
+       </div>
+       <i class="fa-solid fa-bars"onclick="openMenu()"></i>
+    </header>
+    <!------------sub-header session----------->
+    <section class="sub-header" id="sub-header">
+        <h1>About<span> Me</span></h1>
+    </section>
+    <!------------about session-------------->
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="image/HIJAB.JPG" alt="photo">
+        </div>
+        <div class="about-text">  
+        <h4><span>I'm a </span>Design Technologist</h4>
+          <p>And I am proud of who I am, I feel useless when I am not doing the right thing at the right time. so,when I am not working on a project you will find me watching movie, cooking, reading or singing because it make me feel happy doing what I love.</p>
+         <a href="#" class="btn">Let's Talk</a>
+        </div> 
+    </section>
+    <!---------------others------------------>
+     <section class="others" id="others">
+       <div class="sub-text-title">
+         <h2>Why <span>Me?</span></h2>  
+       </div> 
+       <div class="others-img">
+         <img src="image/image3.png" alt="">  
+         <span class="circle-spin"></span>    
+       </div>
+       <div class="others-text">
+         <h3><span>As</span> a design technologist</h3> 
+         <p>I am proud of who am becoming. </p> 
+         <p>Achieving what i want is what am aiming for. </p> 
+       </div>
+       <div>
+           <a href="#" class="btn">Hire Me</a>
+       </div>
+     </section>
+     <!------------footer------------->
+     <footer class="footer">
+         <div class="attribution">
+            <p>Design By Yusro CodeBloom</p> 
+         </div>
+         <div class="move-up">
+             <a href="#sub-header"><i class="fa-solid fa-arrow-up"></i></a>
+         </div>
+     </footer>
+           <!----------js for toggle menu--------->
+      <script>
+       var navMenu=document.getElementById("navMenu");
+         function openMenu(){
+             navMenu.style.right="0"
+         }
+         function closeMenu(){
+             navMenu.style.right="-200px"
+         }
+      </script>
+</body>
+</html>

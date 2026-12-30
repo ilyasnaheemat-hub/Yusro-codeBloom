@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>final project</title>
+    <link rel="stylesheet" href="Yusro CodeBloom.css">
+    <link rel="stylesheet"href=" https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-------------header----------------->
+    <header class="header">
+        <a href="#"><img src="image/finalprojectlogo.png" alt="logo"></a>
+        <div class="navMenu" id="navMenu">
+        <i class="fa-solid fa-circle-xmark"onclick="closeMenu()"></i>
+        <ul>
+            <li><a href="Yusro codeBloom.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li> 
+       </ul>
+       </div>
+       <i class="fa-solid fa-bars"onclick="openMenu()"></i>
+    </header>
+    <!------------sub-header session----------->
+    <section class="sub-header" id="sub-header">
+        <h1>My<span> Portfolio</span></h1>
+    </section>
+     <!-----------portfolio session----------->
+        <section class="portfolio" id="portfolio">
+        <div class="project-content">
+          <h2>My <span>Project</span></h2>  
+        </div>
+          <div class="project-container">
+              <div class="project">
+                <h3>HTML/CSS Exercise</h3>
+                 <a href="https://codebloomaccessibility.netlify.app/" target="_blank">view project</a>
+              </div>
+              <div class="project">  
+                <h3>Student Login</h3>
+                 <a href="https://firstbloomalo.netlify.app/" target="_blank">view project</a>
+              </div>
+         </div>
+        </section>
+    <!---------footer---------->
+     <footer class="footer">
+         <div class="attribution">
+            <p>Design By Yusro CodeBloom</p> 
+         </div>
+         <div class="move-up">
+             <a href="#sub-header"><i class="fa-solid fa-arrow-up"></i></a>
+         </div>
+     </footer>
+           <!----------js for toggle menu--------->
+      <script>
+       var navMenu=document.getElementById("navMenu");
+         function openMenu(){
+             navMenu.style.right="0"
+         }
+         function closeMenu(){
+             navMenu.style.right="-200px"
+         }
+      </script>
+    
+</body>
+</html>

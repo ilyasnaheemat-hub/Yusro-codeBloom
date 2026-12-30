@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>final project</title>
+    <link rel="stylesheet" href="Yusro CodeBloom.css">
+    <link rel="stylesheet"href=" https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+ <!-------------header----------------->
+    <header class="header">
+        <a href="#"><img src="image/finalprojectlogo.png" alt="logo"></a>
+        <div class="navMenu" id="navMenu">
+        <i class="fa-solid fa-circle-xmark"onclick="closeMenu()"></i>
+        <ul>
+            <li><a href="Yusro codeBloom.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li> 
+       </ul>
+       </div>
+       <i class="fa-solid fa-bars"onclick="openMenu()"></i>
+    </header>
+    <!------------sub-header session----------->
+    <section class="sub-header" id="sub-header">
+        <h1><span> My </span>Services</h1>    
+    </section>
+    <!------------services session------------->
+    <section class="services" id="services">
+        <div class="text-title">
+        <h2>What I <span>Do</span>?</h2>    
+        </div>
+        <div class="services-content">
+         <div class="box">
+         <h3>Frontend Developer</h3>
+         <p>I specialized in creating clean designs, attractive layouts and smooth user experiences using HTML, CSS and JAVASCRIPT. </p>
+         <a href="#" class="btn">Let's Talk</a>
+         </div>
+        <div class="box">
+            <h3>Graphic Designer</h3>
+            <p>I am looking forward in learning this design. </p>
+            <a href="#" class="btn">Got Any Ideas</a>
+        </div>
+        
+         <div class="box">
+            <h3>Fashion Designer</h3>
+            <p>I have experience about fashion designing, I can make different wears of your likes and make it up to your taste. </p>
+            <a href="#" class="btn">Let's Talk</a>
+        </div>
+        </section>
+     <!---------------others------------------>
+     <section class="others" id="others">
+       <div class="sub-text-title">
+         <h2> <span>Other</span> Services</h2>  
+       </div> 
+       <div class="others-img">
+         <img src="image/image5.jpg" alt="">  
+         <span class="circle-spin"></span>    
+       </div>
+       <div class="others-text">
+         <h3>As a <span>frontend developer</span> I feel so good when I detect new things or bring new ideas into a design making it look more amazing. 
+           </h3>     
+       </div> 
+     </section>  
+       <!------------footer------------->
+     <footer class="footer">
+         <div class="attribution">
+            <p>Design By Yusro CodeBloom</p> 
+         </div>
+         <div class="move-up">
+             <a href="#sub-header"><i class="fa-solid fa-arrow-up"></i></a>
+         </div>
+     </footer>   
+        <!----------js for toggle menu--------->
+      <script>
+       var navMenu=document.getElementById("navMenu");
+         function openMenu(){
+             navMenu.style.right="0"
+         }
+         function closeMenu(){
+             navMenu.style.right="-200px"
+         }
+      </script>
+</body>
+</html>

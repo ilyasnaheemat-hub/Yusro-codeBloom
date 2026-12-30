@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>final project</title>
+    <link rel="stylesheet" href="Yusro CodeBloom.css">
+    <link rel="stylesheet"href=" https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-------------header----------------->
+    <header class="header">
+        <a href="#"><img src="image/finalprojectlogo.png" alt="logo"></a>
+        <div class="navMenu" id="navMenu">
+        <i class="fa-solid fa-circle-xmark"onclick="closeMenu()"></i>
+        <ul>
+            <li><a href="Yusro codeBloom.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li> 
+       </ul>
+       </div>
+       <i class="fa-solid fa-bars"onclick="openMenu()"></i>
+    </header>
+    <!------------sub-header session----------->
+    <section class="sub-header" id="sub-header">
+        <h1>Contact<span> Me!</span></h1>
+    </section>
+         <!--------------contact session-------------->
+     <section class="contact" id="contact">
+         <div class="contact-text">
+           <h4>Whatever your project may be...</h4>
+           <p>As a design technologist, I am skilled in transforming ideas into beautiful, responsive and user-friendly website.</p>
+         <div class="list">
+           <li><a href="#">+234806026384</a></li>  
+           <li><a href="#">ilyasnaheemat@gmail.com</a></li>
+         </div>
+         <div class="Icons">
+             <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+             <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+             <a href="#"><i class="fa-brands fa-telegram"></i></a>
+         </div>
+         </div>
+         <div class="contact-form">
+             <form action="#">
+                <input type="name" placeholder="Your name"required >
+                <input type="email" placeholder="Your email"required >
+                <input type="tel" placeholder="Your mobile number"required >
+              <textarea name="" id="" cols="35" row="10" placeholder="How can i help you?"required ></textarea> 
+              <input type="submit" value="Send message" class="submit">
+             </form>
+         </div>
+     </section>
+     
+    <!------------footer------------->
+     <footer class="footer">
+         <div class="attribution">
+            <p>Design By Yusro CodeBloom</p> 
+         </div>
+         <div class="move-up">
+             <a href="#sub-header"><i class="fa-solid fa-arrow-up"></i></a>
+         </div>
+     </footer>
+          <!----------js for toggle menu--------->
+      <script>
+       var navMenu=document.getElementById("navMenu");
+         function openMenu(){
+             navMenu.style.right="0"
+         }
+         function closeMenu(){
+             navMenu.style.right="-200px"
+         }
+      </script>
+</body>
+</html>
